@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="10" fill="#c2a05c" />
+  <g fill="none" stroke="#0d0d0b">
+    <circle cx="60" cy="63" r="38" stroke-width="7" />
+    <circle cx="60" cy="63" r="24" stroke-width="6.5" />
+    <circle cx="60" cy="63" r="12" stroke-width="6" />
+  </g>
+  <circle cx="60" cy="63" r="4" fill="#0d0d0b" />
+  <text x="6" y="23" fill="#0d0d0b" font-family="'Arial Narrow', 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="20" letter-spacing="-0.5">BLVD</text>
+</svg>
