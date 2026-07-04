@@ -23,7 +23,7 @@ npx vercel
 
 ## Content
 
-- **Hero** — full-width BOULEVARD wordmark with the "B" monogram (`public/boulevard-b.png`), pill menu and tagline in `app/components/Hero.tsx`.
+- **Hero** — full-width BOULEVARD wordmark with the BLVD target badge (`app/components/LogoMark.tsx`), pill menu and tagline in `app/components/Hero.tsx`.
 - **Story** — `app/components/Story.tsx`, with the Mercedes image (`public/merc.png`) faded into the background.
 - **Releases** — release data lives in `app/components/Releases.tsx`; artwork in `public/releases/`. Includes a "Coming Soon" tile.
 - **Footer** — `app/components/Footer.tsx`. Spotify and Felltone links live here.

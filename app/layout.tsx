@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "BOULEVARD",
     description: "Soul · Deep House · R&B — Andrew Whitehouse & David Pescott",
-    images: ["/boulevard-b.png"],
+    images: ["/blvd-badge.png"],
   },
 };
 
